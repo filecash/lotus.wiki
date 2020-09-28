@@ -47,7 +47,7 @@ export PATH=$PATH:/usr/lib/go-1.14/bin
 
 ##### 2.1 下载代码
 ```bash
-git clone https://github.com/filecash/lotus.git
+git clone https://github.com/filecash/lotus.git --branch filecash/testnet-v0.7.0
 cd lotus/
 ```
 
