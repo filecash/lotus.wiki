@@ -1,7 +1,7 @@
 
 #### 1. System Requirements
 
-Filecash supports Linux and MacOS now. At least 16GB RAM is required. This article will describe how to join EpiK Protocol Test step by step on Ubuntu 18.04.
+Filecash supports Linux and MacOS now. This article will describe how to join Filecash testnet step by step on Ubuntu 18.04.
 
 ##### 1.1 Hardware
 
