@@ -46,7 +46,7 @@ export PATH=$PATH:/usr/lib/go-1.14/bin
 ##### 2.1 Installation (Only Ubuntu18.04 system configurable at the moment.)
 
 *In the early stage, for the sake of protecting the project, only part of the source code will be opened in the testing stage, and all the code will be opened before the main network comes online. Please proceed with [the complied binary program](https://github.com/filecash/lotus/releases/tag/filescash-incentive-testnet-v0.7.0-beta1) if you hope to join Filecash testnet. Only Ubuntu18.04 system configurable at the moment.*
- 
+
 Please download the compiled binary program at [https://github.com/filecash/lotus/releases/tag/filescash-incentive-testnet-v0.7.0-beta1](https://github.com/filecash/lotus/releases/tag/filescash-incentive-testnet-v0.7.0-beta1), then extract and import the file to the /usr/local/bin directory.
 
 ##### 2.2 Compile and install (Currently unavailable, the code is not all open source, compilation will fail)
