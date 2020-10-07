@@ -1,7 +1,7 @@
 
 #### 1. System Requirements
 
-Filecash supports Linux and MacOS now. This article will describe how to join Filecash testnet step by step on Ubuntu 18.04.
+Filecash supports Linux and MacOS now, does not support Windows. This article will describe how to join Filecash testnet step by step on Ubuntu 18.04.
 
 ##### 1.1 Hardware
 
