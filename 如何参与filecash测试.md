@@ -5,7 +5,7 @@ Filecash 可以在 Linux 和 MacOS 上运行，不支持 Windows 系统。本篇
 
 ##### 1.1 硬件配置
 
-Filecash 目前支持 4GiB 的扇区配置，其他尺寸扇区将会陆续开放。成为矿工的最小存储空间为 100GiB。教程使用的配置为 2TB 硬盘空间, 8核CPU, 16GB内存。
+Filecash 目前支持 4GiB 的扇区，其他尺寸扇区将会陆续开放。成为矿工的最小存储空间为 100GiB。教程使用的配置为 2TB 硬盘空间, 8核CPU, 16GB内存。
 
 ##### 1.2 系统依赖
 
@@ -43,15 +43,24 @@ sudo apt-get install golang-1.14-go -y
 export PATH=$PATH:/usr/lib/go-1.14/bin
 ```
 
-#### 2 编译安装
+#### 2 安装
 
-##### 2.1 下载代码
+##### 2.1 直接安装 (目前只适配Ubuntu18.04系统)
+
+*前期出于保护项目的考虑，测试阶段只会开放部分源代码，在主网上线前开源全部代码。如果想加入Filecash测试，请使用编译好的[二进制程序](https://github.com/filecash/lotus/releases/tag/filescash-incentive-testnet-v0.7.0-beta1)，目前只适配Ubuntu18.04系统。*
+
+从 [https://github.com/filecash/lotus/releases/tag/filescash-incentive-testnet-v0.7.0-beta1](https://github.com/filecash/lotus/releases/tag/filescash-incentive-testnet-v0.7.0-beta1) 下载编译好的二进制文件，解压导入系统 /usr/local/bin 目录即可。
+
+
+##### 2.2 编译安装 (目前不可用，代码未全部开源，编译会失败)
+
+###### 2.2.1 克隆代码
 ```bash
 git clone https://github.com/filecash/lotus.git --branch filecash/testnet-v0.7.0
 cd lotus/
 ```
 
-##### 2.2 编译安装
+###### 2.2.2 编译安装
 
 ```bash
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
