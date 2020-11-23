@@ -102,7 +102,7 @@ Waiting for confirmation on the chain, the creation log will output"Miner succes
 
 #### 4 Start Mining
 
-##### 4.1 Copy ~/.lotus/api/.lotus/token to lotus-miner/.lotus
+##### 4.1 Copy ~/.lotus/api ~/.lotus/token to the lotus-miner machine ~/.lotus
 
 ##### 4.2 Run this command to start the mining node (you can use the screen command mentioned above to run in the background):
 ```bash
@@ -111,24 +111,24 @@ lotus-miner run
 ```
 
 ##### 4.3 Issue a sealing task
-```
+```bash
 lotus-miner sectors pledge
 ```
 
 ##### 4.4 Check the task status
-```
+```bash
 lotus-miner sealing jobs
 ```
 
 #### 5 Add final storage path
 
 ##### 5.1 /opt/miner_store Final storage path
-```
+```bash
 lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 ```
 
 ##### 5.2 fix ~/.lotusminer/sectorstore.json
-```
+```bash
 # fix ~/.lotusminer/sectorstore.json
   num=`grep -i "\"CanStore\": false" ~/.lotusminer/sectorstore.json |awk '{print length($0)}'`
   if [ -z $num ]; then
@@ -139,24 +139,24 @@ lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 #### 6 Build a mining cluster
 
 ##### 6.1 Modify the IP of ListenAddress in ~/.lotus/config.toml
-```
+```bash
 [API]
   ListenAddress = "/ip4/<lotus IP>/tcp/1234/http"
 ```
 
 ##### 6.2 Modify the IP of ListenAddress in ~/.lotusminer/config.toml
-```
+```bash
 [API]
   ListenAddress = "/ip4/<miner IP>/tcp/2345/http"
 ```
 
 ##### 6.3 Copy files
-Copy ~/.lotus/api /.lotus/token to the lotus-miner machine ~/.lotus
+Copy ~/.lotus/api ~/.lotus/token to the lotus-miner machine ~/.lotus
 
-Copy ~/.lotusminer/api /.lotusminer/token to the lotus-worker machine ~/.lotusminer
+Copy ~/.lotusminer/api ~/.lotusminer/token to the lotus-worker machine ~/.lotusminer
 
 ##### 6.4 Start lotus-worker with different functions according to actual needs
-```
+```bash
 #: lotus-worker run -h
    --addpiece                    enable addpiece (default: true)
    --precommit1                  enable precommit1 (32G sectors: 1 core, 128GiB Memory) (default: true)
