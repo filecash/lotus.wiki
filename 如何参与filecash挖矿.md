@@ -126,9 +126,9 @@ lotus-miner sealing jobs
 lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 ```
 
-##### 5.2 fix ~/.lotusminer/sectorstore.json
+##### 5.2 修改 "~/.lotusminer/sectorstore.json"
 ```bash
-  # fix ~/.lotusminer/sectorstore.json
+  # modify "~/.lotusminer/sectorstore.json"
   num=`grep -i "\"CanStore\": false" ~/.lotusminer/sectorstore.json |awk '{print length($0)}'`
   if [ -z $num ]; then
     sed -i "s/\"CanStore\": true/\"CanStore\": false/g"  ~/.lotusminer/sectorstore.json
@@ -137,13 +137,13 @@ lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 
 #### 6 搭建挖矿集群
 
-##### 6.1 修改~/.lotus/config.toml里面ListenAddress的IP
+##### 6.1 修改 "~/.lotus/config.toml" 里面ListenAddress的IP
 ```bash
 [API]
   ListenAddress = "/ip4/<lotus IP>/tcp/1234/http"
 ```
 
-##### 6.2 修改~/.lotusminer/config.toml里面ListenAddress的IP
+##### 6.2 修改 "~/.lotusminer/config.toml" 里面ListenAddress的IP
 ```bash
 [API]
   ListenAddress = "/ip4/<miner IP>/tcp/2345/http"
