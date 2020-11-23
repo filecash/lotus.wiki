@@ -1,11 +1,11 @@
 
 #### 1. System Requirements
 
-Filecash supports Linux and MacOS now, does not support Windows. This article will describe how to join Filecash testnet step by step on Ubuntu 18.04.
+Filecash supports Linux and MacOS now, does not support Windows. This article will describe how to join Filecash mainnet step by step on Ubuntu 18.04.
 
 ##### 1.1 Hardware
 
-Filecash supports sector size with 4GB，other sector size will be used. An available miner should provide at least 100GB storage space. In this article, we use the device with 8 cores, 16GB RAM and 2TB storage space.
+Filecash supports sector size with 4GB，other sector size will be used. An available miner should provide at least 100GB storage space. In this article, we use the device with 8 cores, 128GB RAM and 2TB storage space.
 
 ##### 1.2 Dependency
 
@@ -27,7 +27,7 @@ The Ubuntu installation dependent librarys command is:
 
 ```bash
 sudo apt update
-sudo apt install mesa-opencl-icd ocl-icd-opencl-dev gcc git bzr jq pkg-config curl -y
+sudo apt install mesa-opencl-icd ocl-icd-opencl-dev hwloc libhwloc-dev gcc git bzr jq pkg-config curl -y
 sudo apt upgrade -y
 ```
 
@@ -45,29 +45,26 @@ export PATH=$PATH:/usr/lib/go-1.14/bin
 
 ##### 2.1 Installation (Only Ubuntu18.04 system configurable at the moment.)
 
-*In the early stage, for the sake of protecting the project, only part of the source code will be opened in the testing stage, and all the code will be opened before the main network comes online. Please proceed with [the complied binary program](https://github.com/filecash/lotus/releases/tag/filescash-incentive-testnet-v0.7.0-beta1) if you hope to join Filecash testnet. Only Ubuntu18.04 system configurable at the moment.*
-
-Please download the compiled binary program at [https://github.com/filecash/lotus/releases/tag/filescash-incentive-testnet-v0.7.0-beta1](https://github.com/filecash/lotus/releases/tag/filescash-incentive-testnet-v0.7.0-beta1), then extract and import the file to the /usr/local/bin directory.
+Please download the compiled binary program at [https://github.com/filecash/lotus/releases](https://github.com/filecash/lotus/releases), then extract and import the file to the /usr/local/bin directory.
 
 ##### 2.2 Compile and install (Currently unavailable, the code is not all open source, compilation will fail)
 
 ###### 2.2.1 Clone
 
 ```bash
-git clone https://github.com/filecash/lotus.git --branch filecash/testnet-v0.7.0
-cd lotus/
+git clone https://github.com/filecash/lotus_builder
+cd lotus_builder/
 ```
 
 ###### 2.2.2 Compile & Install
 
 ```bash
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-source $HOME/.cargo/env
-make all 
-sudo make install
+bash builder -a
+cd lotus/
+make install
 ```
 
-#### 3 Trial test network
+#### 3 Join Filecash network
 
 ##### 3.1 Launch Node
 
@@ -88,7 +85,7 @@ Create Wallet
 lotus wallet new bls
 ```
 
-obtain the wallet address, and receive test coins at  [faucet](http://faucet.testnet.file.cash/).
+
 ```bash
 owner=`lotus wallet list`
 ```
