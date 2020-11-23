@@ -84,7 +84,7 @@ lotus daemon
 lotus wallet new bls
 ```
 
-从交易所购买FIC(Filecash)，体现到申请的钱包地址。
+从交易所购买FIC(Filecash)，提现到申请的钱包地址。
 ```bash
 owner=`lotus wallet list`
 ```
@@ -110,23 +110,24 @@ lotus-miner run
 ```
 
 ##### 4.3 下发一个密封任务
-```
+```bash
 lotus-miner sectors pledge
 ```
 
 ##### 4.4 查看任务状态
-```
+```bash
 lotus-miner sealing jobs
 ```
 
 #### 5 新增最终落盘路径
+
 ##### 5.1 /opt/miner_store 最终落盘路径
-```
+```bash
 lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 ```
 
 ##### 5.2 fix ~/.lotusminer/sectorstore.json
-```
+```bash
   # fix ~/.lotusminer/sectorstore.json
   num=`grep -i "\"CanStore\": false" ~/.lotusminer/sectorstore.json |awk '{print length($0)}'`
   if [ -z $num ]; then
@@ -135,14 +136,15 @@ lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 ```
 
 #### 6 搭建挖矿集群
+
 ##### 6.1 修改~/.lotus/config.toml里面ListenAddress的IP
-```
+```bash
 [API]
   ListenAddress = "/ip4/<lotus IP>/tcp/1234/http"
 ```
 
 ##### 6.2 修改~/.lotusminer/config.toml里面ListenAddress的IP
-```
+```bash
 [API]
   ListenAddress = "/ip4/<miner IP>/tcp/2345/http"
 ```
@@ -153,7 +155,7 @@ lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 复制 ~/.lotusminer/api ~/.lotusminer/token 到lotus-worker机器 ~/.lotusminer 目录
 
 ##### 6.4 根据实际需求启动不同功能的lotus-worker
-```
+```bash
 #: lotus-worker run -h
    --addpiece                    enable addpiece (default: true)
    --precommit1                  enable precommit1 (32G sectors: 1 core, 128GiB Memory) (default: true)
