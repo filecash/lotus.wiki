@@ -138,13 +138,13 @@ lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 
 #### 6 Build a mining cluster
 
-##### 6.1 Modify the IP of ListenAddress in ~/.lotus/config.toml
+##### 6.1 Modify the IP of ListenAddress in "~/.lotus/config.toml"
 ```bash
 [API]
   ListenAddress = "/ip4/<lotus IP>/tcp/1234/http"
 ```
 
-##### 6.2 Modify the IP of ListenAddress in ~/.lotusminer/config.toml
+##### 6.2 Modify the IP of ListenAddress in "~/.lotusminer/config.toml"
 ```bash
 [API]
   ListenAddress = "/ip4/<miner IP>/tcp/2345/http"
