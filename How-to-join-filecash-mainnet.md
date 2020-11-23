@@ -151,9 +151,9 @@ lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 ```
 
 ##### 6.3 Copy files
-Copy ~/.lotus/api /.lotus/token to the lotus-miner ~/.lotus
+Copy ~/.lotus/api /.lotus/token to the lotus-miner machine ~/.lotus
 
-Copy ~/.lotusminer/api /.lotusminer/token to the lotus-worker ~/.lotusminer
+Copy ~/.lotusminer/api /.lotusminer/token to the lotus-worker machine ~/.lotusminer
 
 ##### 6.4 Start lotus-worker with different functions according to actual needs
 ```
