@@ -121,7 +121,7 @@ lotus-miner sealing jobs
 
 #### 5 新增最终落盘路径
 
-##### 5.1 /opt/miner_store 最终落盘路径
+##### 5.1 最终落盘路径 "/opt/miner_store"
 ```bash
 lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 ```
