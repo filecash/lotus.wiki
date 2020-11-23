@@ -64,11 +64,11 @@ cd lotus/
 make install
 ```
 
-#### 3 Join Filecash network
+#### 3 Join Filecash Mainnet
 
 ##### 3.1 Launch Node
 
-Launch lotus daemon firstly via screen.
+First start the Filecash daemon. It is recommended to keep the Filecash daemon running in the background, so you can use screen, a window management tool that can keep Linux windows running in the background. Install and keep the Filecash daemon running in the background through the following commands:
 
 ```bash
 apt install screen 
@@ -85,7 +85,7 @@ Create Wallet
 lotus wallet new bls
 ```
 
-
+Purchase FIC (Filecash) from exchanges and withdraw them to the applied wallet address: 
 ```bash
 owner=`lotus wallet list`
 ```
@@ -102,9 +102,68 @@ Waiting for confirmation on the chain, the creation log will output"Miner succes
 
 #### 4 Start Mining
 
-Run this command to start the mining node (you can use the screen command mentioned above to run in the background):
+##### 4.1 Copy ~/.lotus/api/.lotus/token to lotus-miner/.lotus
 
+##### 4.2 Run this command to start the mining node (you can use the screen command mentioned above to run in the background):
 ```bash
 screen -S miner
 lotus-miner run
+```
+
+##### 4.3 Issue a sealing task
+```
+lotus-miner sectors pledge
+```
+
+##### 4.4 Check the task status
+```
+lotus-miner sealing jobs
+```
+
+#### 5 Add final storage path
+
+##### 5.1 /opt/miner_store Final storage path
+```
+lotus-miner storage attach --store --weight=10 --init /opt/miner_store
+```
+
+##### 5.2 fix ~/.lotusminer/sectorstore.json
+```
+# fix ~/.lotusminer/sectorstore.json
+  num=`grep -i "\"CanStore\": false" ~/.lotusminer/sectorstore.json |awk '{print length($0)}'`
+  if [ -z $num ]; then
+    sed -i "s/\"CanStore\": true/\"CanStore\": false/g"  ~/.lotusminer/sectorstore.json
+  fi
+```
+
+#### 6 Build a mining cluster
+
+##### 6.1 Modify the IP of ListenAddress in ~/.lotus/config.toml
+```
+[API]
+  ListenAddress = "/ip4/<lotus IP>/tcp/1234/http"
+```
+
+##### 6.2 Modify the IP of ListenAddress in ~/.lotusminer/config.toml
+```
+[API]
+  ListenAddress = "/ip4/<miner IP>/tcp/2345/http"
+```
+
+##### 6.3 Copy files
+Copy ~/.lotus/api /.lotus/token to the lotus-miner ~/.lotus
+
+Copy ~/.lotusminer/api /.lotusminer/token to the lotus-worker ~/.lotusminer
+
+##### 6.4 Start lotus-worker with different functions according to actual needs
+```
+#: lotus-worker run -h
+   --addpiece                    enable addpiece (default: true)
+   --precommit1                  enable precommit1 (32G sectors: 1 core, 128GiB Memory) (default: true)
+   --precommit2                  enable precommit2 (32G sectors: all cores, 96GiB Memory) (default: true)
+   --commit                      enable commit (32G sectors: all cores or GPUs, 128GiB Memory + 64GiB swap) (default: true)
+   --precommit1max value         Allow the maximum number of simultaneous tasks for precommit1, default value: 0 (default: 0)
+   --precommit2max value         Allow the maximum number of simultaneous tasks for precommit2, default value: 0 (default: 0)
+   --commitmax value             Allow the maximum number of simultaneous tasks for commit1, default value: 0 (default: 0)
+   --group value                 Allow the maximum number of simultaneous tasks for commit2, default value: 65535 (default: "all")
 ```
