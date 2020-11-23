@@ -122,7 +122,7 @@ lotus-miner sealing jobs
 
 #### 5 Add final storage path
 
-##### 5.1 /opt/miner_store Final storage path
+##### 5.1 Final storage path "/opt/miner_store"
 ```bash
 lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 ```
