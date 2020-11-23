@@ -127,9 +127,9 @@ lotus-miner sealing jobs
 lotus-miner storage attach --store --weight=10 --init /opt/miner_store
 ```
 
-##### 5.2 fix ~/.lotusminer/sectorstore.json
+##### 5.2 modify "~/.lotusminer/sectorstore.json"
 ```bash
-# fix ~/.lotusminer/sectorstore.json
+  # modify "~/.lotusminer/sectorstore.json"
   num=`grep -i "\"CanStore\": false" ~/.lotusminer/sectorstore.json |awk '{print length($0)}'`
   if [ -z $num ]; then
     sed -i "s/\"CanStore\": true/\"CanStore\": false/g"  ~/.lotusminer/sectorstore.json
