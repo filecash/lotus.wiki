@@ -80,7 +80,7 @@ After the daemon is started, press CTRL+A+D to exit the current window.After tha
 
 ###### 3.1.1 Snapshot to restore node data
 ```
-# 1.Backup private key:
+# 1. Backup private key:
   lotus wallet export f1xxxxxxxx > f1xxxxxxxx.key
 or
   lotus wallet export f3xxxxxxxx > f3xxxxxxxx.key
