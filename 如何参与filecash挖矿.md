@@ -79,7 +79,7 @@ lotus daemon
 
 ###### 3.1.1 快照恢复节点数据
 ```
-# 1.备份私钥:
+# 1. 备份私钥:
   lotus wallet export f1xxxxxxxx > f1xxxxxxxx.key
 or
   lotus wallet export f3xxxxxxxx > f3xxxxxxxx.key
