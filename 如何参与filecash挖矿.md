@@ -77,6 +77,21 @@ lotus daemon
 
 守护进程启动后，按下 CTRL+A+D 来退出当前窗体。之后可以使用 screen -ls 来查看后台窗体列表，screen –r lotus 
 
+###### 3.1.1 Snapshots
+```
+# 1.Backup private key:
+  lotus wallet export f1xxxxxxxx > f1xxxxxxxx.key
+or
+  lotus wallet export f3xxxxxxxx > f3xxxxxxxx.key
+# 2. Close all Lotus programs
+# 3. Rename the Lotus directory:
+  mv ~/.lotus  ~/.lotus-bak
+# 4. The wget download snapshot file: (at 2 a.m. every day update snapshot file on the same day)
+  wget https://snapshot.file.cash/fic-snapshot-20201209.car
+# 5. Import snapshot file:
+  lotus daemon --import-snapshot fic-snapshot-20201209.car
+```
+
 ##### 3.2 创建钱包
 
 创建钱包
