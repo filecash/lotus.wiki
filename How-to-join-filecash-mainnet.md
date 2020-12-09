@@ -78,6 +78,21 @@ lotus daemon
 
 After the daemon is started, press CTRL+A+D to exit the current window.After that, you can use screen -ls to view the list of background windows，screen –r lotus 
 
+###### 3.1.1 Snapshots
+```
+# 1.Backup private key:
+  lotus wallet export f1xxxxxxxx > f1xxxxxxxx.key
+or
+  lotus wallet export f3xxxxxxxx > f3xxxxxxxx.key
+# 2. Close all Lotus programs
+# 3. Rename the Lotus directory:
+  mv ~/.lotus  ~/.lotus-bak
+# 4. The wget download snapshot file: (at 2 a.m. every day update snapshot file on the same day)
+  wget https://snapshot.file.cash/fic-snapshot-20201209.car
+# 5. Import snapshot file:
+  lotus daemon --import-snapshot fic-snapshot-20201209.car
+```
+
 ##### 3.2 Create Wallet
 
 Create Wallet
