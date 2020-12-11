@@ -5,7 +5,7 @@ Filecash supports Linux and MacOS now, does not support Windows. This article wi
 
 ##### 1.1 Hardware
 
-Filecash supports sector size with 4GB，other sector size will be used. An available miner should provide at least 100GB storage space. In this article, we use the device with 8 cores, 128GB RAM and 2TB storage space.
+Filecash supports sector size with 4GB，other sector size will be used. An available miner should provide at least 100GB storage space. In this article, we use the device with 8 cores, 128GB RAM, Graphics Card memory is not less than 8196MB, 2TB storage space.
 
 ##### 1.2 Dependency
 
