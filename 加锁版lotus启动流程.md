@@ -1,10 +1,10 @@
-# 加锁版lotus分支
+### 加锁版lotus分支
 https://github.com/filecash/lotus/commits/filecash/v0.9.0-lock
 
-# 加锁版lotus_builder分支
+### 加锁版lotus_builder分支
 https://github.com/filecash/lotus_builder/tree/filecash/v0.9.0-lock
 
-# 加锁版lotus启动流程
+### 加锁版lotus启动流程
 - 1.手动设置初始密码（密码强度：数字+字母组合，如：321423u9y8d2fwfl），成功会生成$LOTUS_PATH/keystore/passwd文件。
 ```
 lotus daemon --setup-passwd
@@ -38,7 +38,7 @@ lotus wallet export --passwd <password> ...
 lotus send --passwd <password> ...
 ```
 
-# 加锁版lotus操作说明
+### 加锁版lotus操作说明
 - 设置初始密码前存在的钱包，是普通模式，无限制。
 - 设置初始密码后导入的钱包，是加密模式，需要处于解锁状态消息才能上链。
 - lotus节点处于解锁状态，转账交易和导出私钥也必须输入密码。
