@@ -1,1 +1,1 @@
-Welcome to the lotus wiki!
+Welcome to the filecash wiki!
