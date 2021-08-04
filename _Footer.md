@@ -6,3 +6,7 @@
 
 - [2.Instructions on wallet encryption](https://github.com/filecash/lotus/wiki/2.Instructions-on-wallet-encryption)
 - [2.钱包加密使用说明书](https://github.com/filecash/lotus/wiki/2.%E9%92%B1%E5%8C%85%E5%8A%A0%E5%AF%86%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6)
+
+- [3.Tutorial on the distributed Miner](https://github.com/filecash/lotus/wiki/3.Tutorial-on-the-distributed-Miner)
+- [3.分布式Miner使用说明书](https://github.com/filecash/lotus/wiki/3.%E5%88%86%E5%B8%83%E5%BC%8FMiner%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6)
+
