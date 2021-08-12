@@ -10,3 +10,5 @@
 - [3.Tutorial on the distributed Miner](https://github.com/filecash/lotus/wiki/3.Tutorial-on-the-distributed-Miner)
 - [3.分布式Miner使用说明书](https://github.com/filecash/lotus/wiki/3.%E5%88%86%E5%B8%83%E5%BC%8FMiner%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6)
 
+- [4.Instruction on C2 remote operation](https://github.com/filecash/lotus/wiki/4.Instruction-on-C2-remote-operation)
+- [4.远程C2使用说明书](https://github.com/filecash/lotus/wiki/4.%E8%BF%9C%E7%A8%8BC2%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6)
