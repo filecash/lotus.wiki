@@ -12,3 +12,7 @@
 
 - [4.Instruction on C2 remote operation](https://github.com/filecash/lotus/wiki/4.Instruction-on-C2-remote-operation)
 - [4.远程C2使用说明书](https://github.com/filecash/lotus/wiki/4.%E8%BF%9C%E7%A8%8BC2%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6)
+
+- [5.Instruction on Sector Recovery](https://github.com/filecash/lotus/wiki/5.Instruction-on-Sector-Recovery)
+- [5.扇区恢复工具使用说明书](https://github.com/filecash/lotus/wiki/5.%E6%89%87%E5%8C%BA%E6%81%A2%E5%A4%8D%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6)
+
